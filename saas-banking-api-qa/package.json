@@ -1,0 +1,17 @@
+{
+  "name": "saas-banking-api-qa",
+  "version": "1.0.0",
+  "description": "Jest + Supertest API automation suite for a sample banking SaaS",
+  "scripts": {
+    "start:mock": "node mock-server/server.js",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watchAll"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.0",
+    "express": "^4.18.2",
+    "axios": "^1.4.0",
+    "jest-html-reporters": "^3.7.0"
+  }
+}
